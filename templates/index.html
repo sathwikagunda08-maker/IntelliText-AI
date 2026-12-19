@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Smart Assistant</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI Smart Assistant</h1>
+            <p>Your personal AI-powered writing assistant</p>
+        </header>
+        <main>
+            <h2>How can I help you today?</h2>
+            <textarea
+                id="userInput"
+                placeholder="Enter your text or ask a question..."
+            ></textarea>
+            <div class="buttons">
+                <button onclick="sendMessage()">
+                    Ask AI
+                </button>
+                <button onclick="summarizeText()">
+                    Summarize
+                </button>
+                <button onclick="correctGrammar()">
+                    Grammar Corrector
+                </button>
+                <button onclick="rewriteText()">
+                    Rewrite
+                </button>
+            </div>
+            <section class="response-box">
+                <h3>AI Response</h3>
+                <div id="response">
+                    Your AI response will appear here.
+                </div>
+            </section>
+        </main>
+        <footer>
+            <p>Powered by Python, Flask and AI</p>
+        </footer>
+    </div>
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
